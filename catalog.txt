@@ -1,0 +1,24 @@
+# Title|Steam app ID|genre ID|release year
+Baldur's Gate 3|1086940|rpg|2023
+The Witcher 3: Wild Hunt|292030|rpg|2015
+Cyberpunk 2077|1091500|rpg|2020
+Elden Ring|1245620|rpg|2022
+Stardew Valley|413150|simulation|2016
+Hollow Knight|367520|platform|2017
+Portal 2|620|puzzle|2011
+The Elder Scrolls V: Skyrim Special Edition|489830|rpg|2016
+Factorio|427520|rts|2020
+Terraria|105600|survival|2011
+Hades|1145360|roguelike|2020
+Slay the Spire|646570|strategy|2019
+Disco Elysium - The Final Cut|632470|rpg|2019
+Divinity: Original Sin 2|435150|rpg|2017
+Red Dead Redemption 2|1174180|action|2019
+No Man's Sky|275850|survival|2016
+Subnautica|264710|survival|2018
+RimWorld|294100|simulation|2018
+Cities: Skylines|255710|simulation|2015
+Civilization VI|289070|strategy|2016
+Age of Empires II: Definitive Edition|813780|rts|2019
+Brotato|1942280|roguelike|2023
+Vampire Survivors|1794680|roguelike|2022
